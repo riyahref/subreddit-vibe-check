@@ -51,6 +51,7 @@ export default function SearchForm({ onSearch, isLoading, currentSubreddit }) {
     <div style={{ marginBottom: "32px" }}>
       <form onSubmit={handleSubmit}>
         <div
+          className="search-box-row"
           style={{
             padding: "6px 6px 6px 16px",
             display: "flex",

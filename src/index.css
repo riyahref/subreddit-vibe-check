@@ -120,3 +120,14 @@ h6 {
     padding: 24px 16px 40px 16px;
   }
 }
+
+@media (max-width: 520px) {
+  .search-box-row {
+    flex-wrap: wrap !important;
+  }
+  .search-box-row button[type="submit"] {
+    width: 100% !important;
+    justify-content: center !important;
+    margin-top: 4px !important;
+  }
+}
