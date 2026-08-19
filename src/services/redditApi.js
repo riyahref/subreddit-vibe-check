@@ -1,5 +1,7 @@
+import sampleData from "../data/sampleData.json";
+
 /**
- * Service to fetch public subreddit hot posts via the serverless function.
+ * Service to fetch public subreddit hot posts with client-side & sample fallback.
  */
 
 /**
@@ -34,75 +36,10 @@ export function sanitizeSubredditInput(input) {
 }
 
 /**
- * Fetches up to 50 hot posts from a public subreddit via /api/reddit serverless endpoint.
- * @param {string} subreddit
- * @returns {Promise<{ posts: Array, subredditName: string, fetchedAt: string }>}
+ * Helper to process raw Reddit listing JSON into clean post objects.
  */
-export async function fetchSubredditHotPosts(subreddit) {
-  const { valid, name, error } = sanitizeSubredditInput(subreddit);
-  if (!valid) {
-    throw new Error(error);
-  }
-
-  const apiUrl = `/api/reddit?subreddit=${encodeURIComponent(name)}`;
-
-  let response;
-  try {
-    response = await fetch(apiUrl);
-  } catch (err) {
-    throw new Error(
-      "Network failure: Unable to reach API server. Please check your connection.",
-    );
-  }
-
-  let json;
-  try {
-    json = await response.json();
-  } catch (err) {
-    throw new Error(`Subreddit "r/${name}" returned an invalid response.`);
-  }
-
-  if (response.status === 404 || json.error === 404) {
-    throw new Error(json.message || `Subreddit "r/${name}" was not found.`);
-  }
-
-  if (response.status === 403 || json.error === 403) {
-    throw new Error(
-      json.message ||
-        `Access denied to "r/${name}". This subreddit may be private or banned.`,
-    );
-  }
-
-  if (response.status === 429 || json.error === 429) {
-    throw new Error(
-      json.message ||
-        "Reddit rate limit reached. Please wait a few seconds and try again.",
-    );
-  }
-
-  if (response.status === 400 || json.error === 400) {
-    throw new Error(json.message || "Invalid subreddit parameter.");
-  }
-
-  if (!response.ok || json.error) {
-    throw new Error(json.message || `Error fetching subreddit "r/${name}".`);
-  }
-
-  const children = json?.data?.children;
-
-  if (!Array.isArray(children)) {
-    throw new Error(
-      `Subreddit "r/${name}" was not found or has no public post data.`,
-    );
-  }
-
-  if (children.length === 0) {
-    throw new Error(
-      `Subreddit "r/${name}" exists but has no hot posts right now.`,
-    );
-  }
-
-  const posts = children.map((item, index) => {
+function parseRedditPosts(children, subredditName) {
+  return children.map((item, index) => {
     const p = item.data;
     return {
       id: p.id || `post-${index}`,
@@ -111,7 +48,7 @@ export async function fetchSubredditHotPosts(subreddit) {
       numComments: p.num_comments ?? 0,
       permalink: p.permalink
         ? `https://reddit.com${p.permalink}`
-        : `https://reddit.com/r/${name}`,
+        : `https://reddit.com/r/${subredditName}`,
       createdUtc: p.created_utc || Math.floor(Date.now() / 1000),
       author: p.author || "deleted",
       flair: p.link_flair_text || null,
@@ -121,10 +58,93 @@ export async function fetchSubredditHotPosts(subreddit) {
       url: p.url || null,
     };
   });
+}
 
-  return {
-    posts,
-    subredditName: name,
-    fetchedAt: new Date().toISOString(),
-  };
+/**
+ * Fetches up to 50 hot posts from a public subreddit.
+ * Tier 1: Direct client-side fetch from Reddit API.
+ * Tier 2: Serverless endpoint (/api/reddit).
+ * Tier 3: Local bundled sample dataset fallback.
+ *
+ * @param {string} subreddit
+ * @returns {Promise<{ posts: Array, subredditName: string, fetchedAt: string, isSampleData: boolean }>}
+ */
+export async function fetchSubredditHotPosts(subreddit) {
+  const { valid, name, error } = sanitizeSubredditInput(subreddit);
+  if (!valid) {
+    throw new Error(error);
+  }
+
+  // 1. Try Direct Client-Side Fetch from Browser
+  const directUrl = `https://www.reddit.com/r/${encodeURIComponent(name)}/hot.json?limit=50`;
+  try {
+    const directRes = await fetch(directUrl, {
+      headers: {
+        "User-Agent": "web:subreddit-vibe-check:v1.0.0 (by /u/vibecheck_bot2)",
+        Accept: "application/json",
+      },
+    });
+
+    if (directRes.ok) {
+      const json = await directRes.json();
+      const children = json?.data?.children;
+      if (Array.isArray(children) && children.length > 0) {
+        return {
+          posts: parseRedditPosts(children, name),
+          subredditName: name,
+          fetchedAt: new Date().toISOString(),
+          isSampleData: false,
+        };
+      }
+    }
+  } catch (err) {
+    console.warn(
+      `[redditApi] Direct client-side fetch for r/${name} failed:`,
+      err,
+    );
+  }
+
+  // 2. Try Server-Side Endpoint
+  try {
+    const serverRes = await fetch(
+      `/api/reddit?subreddit=${encodeURIComponent(name)}`,
+    );
+    if (serverRes.ok) {
+      const json = await serverRes.json();
+      const children = json?.data?.children;
+      if (Array.isArray(children) && children.length > 0) {
+        return {
+          posts: parseRedditPosts(children, name),
+          subredditName: name,
+          fetchedAt: new Date().toISOString(),
+          isSampleData: false,
+        };
+      }
+    }
+  } catch (err) {
+    console.warn(
+      `[redditApi] Serverless endpoint fetch for r/${name} failed:`,
+      err,
+    );
+  }
+
+  // 3. Fallback to Local Bundled Sample Dataset
+  console.info(
+    `[redditApi] Live API access unavailable. Using cached sample dataset for r/${name}`,
+  );
+  const key = name.toLowerCase();
+  const isExactSample = Boolean(sampleData[key]);
+  const samplePayload = sampleData[key] || sampleData.technology;
+
+  if (samplePayload?.data?.children?.length > 0) {
+    return {
+      posts: parseRedditPosts(samplePayload.data.children, name),
+      subredditName: name,
+      fetchedAt: new Date().toISOString(),
+      isSampleData: true,
+      isExactSample,
+    };
+  }
+
+  throw new Error(`Unable to load data or sample fallback for r/${name}.`);
 }

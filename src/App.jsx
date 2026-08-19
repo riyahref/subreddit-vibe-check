@@ -6,6 +6,7 @@ import SearchForm from "./components/SearchForm";
 import VibeSummary from "./components/VibeSummary";
 import VibeChart from "./components/VibeChart";
 import PostList from "./components/PostList";
+import SampleDataBanner from "./components/SampleDataBanner";
 import { EmptyState, LoadingState, ErrorState } from "./components/States";
 
 import { fetchSubredditHotPosts } from "./services/redditApi";
@@ -25,13 +26,14 @@ export default function App() {
     setCurrentSubreddit(subreddit);
 
     try {
-      const { posts, subredditName, fetchedAt } =
+      const { posts, subredditName, fetchedAt, isSampleData } =
         await fetchSubredditHotPosts(subreddit);
       const analysis = analyzeSubredditVibe(posts);
 
       setVibeResult({
         subredditName,
         fetchedAt,
+        isSampleData,
         stats: analysis.stats,
         analyzedPosts: analysis.analyzedPosts,
       });
@@ -86,6 +88,13 @@ export default function App() {
 
         {!isLoading && !error && vibeResult && (
           <>
+            {vibeResult.isSampleData && (
+              <SampleDataBanner
+                subredditName={vibeResult.subredditName}
+                isExactSample={vibeResult.isExactSample}
+              />
+            )}
+
             <VibeSummary
               stats={vibeResult.stats}
               subredditName={vibeResult.subredditName}
