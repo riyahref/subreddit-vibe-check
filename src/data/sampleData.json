@@ -1,0 +1,2423 @@
+{
+  "technology": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-1",
+            "title": "New open-source AI model achieves state-of-the-art performance on coding benchmarks",
+            "score": 2015,
+            "num_comments": 183,
+            "permalink": "/r/technology/comments/sample_1/",
+            "created_utc": 1787133447,
+            "author": "user_technology_1",
+            "link_flair_text": "Featured",
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_1/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-2",
+            "title": "Researchers develop new solid-state battery technology with 3x energy density",
+            "score": 2248,
+            "num_comments": 416,
+            "permalink": "/r/technology/comments/sample_2/",
+            "created_utc": 1787131462,
+            "author": "user_technology_2",
+            "link_flair_text": null,
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_2/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-3",
+            "title": "Major web browser introduces built-in privacy protection against cross-site tracking",
+            "score": 4917,
+            "num_comments": 294,
+            "permalink": "/r/technology/comments/sample_3/",
+            "created_utc": 1787129107,
+            "author": "user_technology_3",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_3/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-4",
+            "title": "EU passes comprehensive new regulations on artificial intelligence and data sovereignty",
+            "score": 2276,
+            "num_comments": 116,
+            "permalink": "/r/technology/comments/sample_4/",
+            "created_utc": 1787128184,
+            "author": "user_technology_4",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_4/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-5",
+            "title": "Quantum processor demonstrates fault-tolerant error correction in benchmark test",
+            "score": 682,
+            "num_comments": 60,
+            "permalink": "/r/technology/comments/sample_5/",
+            "created_utc": 1787126145,
+            "author": "user_technology_5",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_5/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-6",
+            "title": "Tech workers form independent union across major cloud computing divisions",
+            "score": 5104,
+            "num_comments": 754,
+            "permalink": "/r/technology/comments/sample_6/",
+            "created_utc": 1787124239,
+            "author": "user_technology_6",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_6/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-7",
+            "title": "New Linux kernel release includes major memory optimization and Rust driver support",
+            "score": 4508,
+            "num_comments": 644,
+            "permalink": "/r/technology/comments/sample_7/",
+            "created_utc": 1787122470,
+            "author": "user_technology_7",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_7/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-8",
+            "title": "Cybersecurity firm uncovers zero-day vulnerability affecting enterprise routers",
+            "score": 4781,
+            "num_comments": 866,
+            "permalink": "/r/technology/comments/sample_8/",
+            "created_utc": 1787120490,
+            "author": "user_technology_8",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_8/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-9",
+            "title": "Solar power efficiency reaches record 34% with new perovskite tandem cells",
+            "score": 1050,
+            "num_comments": 81,
+            "permalink": "/r/technology/comments/sample_9/",
+            "created_utc": 1787118328,
+            "author": "user_technology_9",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_9/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-10",
+            "title": "NASA unveils next-gen satellite communication network using deep-space optical lasers",
+            "score": 2100,
+            "num_comments": 354,
+            "permalink": "/r/technology/comments/sample_10/",
+            "created_utc": 1787116761,
+            "author": "user_technology_10",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_10/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-11",
+            "title": "Open-source silicon initiative releases new 64-bit RISC-V processor architecture",
+            "score": 4530,
+            "num_comments": 658,
+            "permalink": "/r/technology/comments/sample_11/",
+            "created_utc": 1787115501,
+            "author": "user_technology_11",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_11/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-12",
+            "title": "Major tech company announces full transition to 100% renewable energy for data centers",
+            "score": 2205,
+            "num_comments": 119,
+            "permalink": "/r/technology/comments/sample_12/",
+            "created_utc": 1787113092,
+            "author": "user_technology_12",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_12/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-13",
+            "title": "Breakthrough in optical computing enables ultra-fast parallel matrix operations",
+            "score": 2344,
+            "num_comments": 371,
+            "permalink": "/r/technology/comments/sample_13/",
+            "created_utc": 1787111812,
+            "author": "user_technology_13",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_13/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-14",
+            "title": "WebAssembly 3.0 spec finalized with native garbage collection and multi-threading",
+            "score": 2396,
+            "num_comments": 457,
+            "permalink": "/r/technology/comments/sample_14/",
+            "created_utc": 1787109849,
+            "author": "user_technology_14",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_14/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-15",
+            "title": "New open-source encryption algorithm receives formal verification certificate",
+            "score": 5848,
+            "num_comments": 680,
+            "permalink": "/r/technology/comments/sample_15/",
+            "created_utc": 1787108173,
+            "author": "user_technology_15",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_15/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-16",
+            "title": "Generative audio synthesis model creates realistic acoustic environments in real-time",
+            "score": 6930,
+            "num_comments": 713,
+            "permalink": "/r/technology/comments/sample_16/",
+            "created_utc": 1787106433,
+            "author": "user_technology_16",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_16/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-17",
+            "title": "Engineers design ultra-low-power microchip powered by thermal ambient energy",
+            "score": 4226,
+            "num_comments": 479,
+            "permalink": "/r/technology/comments/sample_17/",
+            "created_utc": 1787104103,
+            "author": "user_technology_17",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_17/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-18",
+            "title": "Major operating system updates default file system to copy-on-write architecture",
+            "score": 5132,
+            "num_comments": 671,
+            "permalink": "/r/technology/comments/sample_18/",
+            "created_utc": 1787102955,
+            "author": "user_technology_18",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_18/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-19",
+            "title": "Autonomous drone delivery service gets green light for nationwide operations",
+            "score": 1574,
+            "num_comments": 314,
+            "permalink": "/r/technology/comments/sample_19/",
+            "created_utc": 1787100233,
+            "author": "user_technology_19",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_19/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-20",
+            "title": "Self-hosting community releases new unified dashboard for container management",
+            "score": 769,
+            "num_comments": 142,
+            "permalink": "/r/technology/comments/sample_20/",
+            "created_utc": 1787099122,
+            "author": "user_technology_20",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_20/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-21",
+            "title": "Graph database engine achieves 10x throughput improvement with GPU acceleration",
+            "score": 2824,
+            "num_comments": 339,
+            "permalink": "/r/technology/comments/sample_21/",
+            "created_utc": 1787097215,
+            "author": "user_technology_21",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_21/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-22",
+            "title": "New open-source framework simplifies distributed microservice orchestration",
+            "score": 7664,
+            "num_comments": 1168,
+            "permalink": "/r/technology/comments/sample_22/",
+            "created_utc": 1787095725,
+            "author": "user_technology_22",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_22/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-23",
+            "title": "Researchers create biodegradable plastic alternative from marine algae",
+            "score": 3293,
+            "num_comments": 332,
+            "permalink": "/r/technology/comments/sample_23/",
+            "created_utc": 1787093812,
+            "author": "user_technology_23",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_23/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-24",
+            "title": "Wearable health sensor detects early signs of cardiovascular stress with high accuracy",
+            "score": 2296,
+            "num_comments": 449,
+            "permalink": "/r/technology/comments/sample_24/",
+            "created_utc": 1787092177,
+            "author": "user_technology_24",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_24/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-25",
+            "title": "Global fiber optic network upgrade reduces transatlantic latency by 15ms",
+            "score": 6145,
+            "num_comments": 1032,
+            "permalink": "/r/technology/comments/sample_25/",
+            "created_utc": 1787089729,
+            "author": "user_technology_25",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_25/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-26",
+            "title": "Next-generation Wi-Fi 8 standard promises 100Gbps speeds and sub-millisecond jitter",
+            "score": 5156,
+            "num_comments": 436,
+            "permalink": "/r/technology/comments/sample_26/",
+            "created_utc": 1787087950,
+            "author": "user_technology_26",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_26/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-27",
+            "title": "Open-source robotics operating system gets native real-time operating system kernel",
+            "score": 6820,
+            "num_comments": 417,
+            "permalink": "/r/technology/comments/sample_27/",
+            "created_utc": 1787086300,
+            "author": "user_technology_27",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_27/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-28",
+            "title": "Deep learning model predicts protein folding dynamics with atomic precision",
+            "score": 3287,
+            "num_comments": 416,
+            "permalink": "/r/technology/comments/sample_28/",
+            "created_utc": 1787084191,
+            "author": "user_technology_28",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_28/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-29",
+            "title": "New programming language focuses on compile-time memory safety without garbage collection",
+            "score": 5565,
+            "num_comments": 655,
+            "permalink": "/r/technology/comments/sample_29/",
+            "created_utc": 1787082575,
+            "author": "user_technology_29",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_29/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-30",
+            "title": "Tech coalition launches initiative to combat deepfakes with cryptographic provenance",
+            "score": 6413,
+            "num_comments": 986,
+            "permalink": "/r/technology/comments/sample_30/",
+            "created_utc": 1787081014,
+            "author": "user_technology_30",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_30/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-31",
+            "title": "Chipmaker announces 1.4nm process node entering risk production phase",
+            "score": 1937,
+            "num_comments": 346,
+            "permalink": "/r/technology/comments/sample_31/",
+            "created_utc": 1787079567,
+            "author": "user_technology_31",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_31/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-32",
+            "title": "New spatial audio technology achieves immersive 3D soundscapes using standard headphones",
+            "score": 4997,
+            "num_comments": 421,
+            "permalink": "/r/technology/comments/sample_32/",
+            "created_utc": 1787077379,
+            "author": "user_technology_32",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_32/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-33",
+            "title": "Automated code refactoring tool cuts technical debt in legacy codebases by half",
+            "score": 2317,
+            "num_comments": 288,
+            "permalink": "/r/technology/comments/sample_33/",
+            "created_utc": 1787075983,
+            "author": "user_technology_33",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_33/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-34",
+            "title": "High-efficiency heat pumps gain widespread adoption in extreme cold climate regions",
+            "score": 5219,
+            "num_comments": 873,
+            "permalink": "/r/technology/comments/sample_34/",
+            "created_utc": 1787073930,
+            "author": "user_technology_34",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_34/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-35",
+            "title": "Researchers demonstrate room-temperature superconductor candidate under moderate pressure",
+            "score": 7245,
+            "num_comments": 978,
+            "permalink": "/r/technology/comments/sample_35/",
+            "created_utc": 1787071514,
+            "author": "user_technology_35",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_35/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-36",
+            "title": "New open-source database engine handles petabyte-scale analytics in real time",
+            "score": 2329,
+            "num_comments": 298,
+            "permalink": "/r/technology/comments/sample_36/",
+            "created_utc": 1787070346,
+            "author": "user_technology_36",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_36/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-37",
+            "title": "Edge computing framework enables low-latency computer vision on microcontrollers",
+            "score": 7773,
+            "num_comments": 856,
+            "permalink": "/r/technology/comments/sample_37/",
+            "created_utc": 1787068033,
+            "author": "user_technology_37",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_37/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-38",
+            "title": "Privacy-focused search engine reaches 100 million daily queries milestone",
+            "score": 742,
+            "num_comments": 120,
+            "permalink": "/r/technology/comments/sample_38/",
+            "created_utc": 1787066162,
+            "author": "user_technology_38",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_38/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-39",
+            "title": "New semiconductor material outperforms silicon in high-voltage power electronics",
+            "score": 5881,
+            "num_comments": 687,
+            "permalink": "/r/technology/comments/sample_39/",
+            "created_utc": 1787065223,
+            "author": "user_technology_39",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_39/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-40",
+            "title": "Open-source LLM quantization technique reduces VRAM usage by 75% with zero quality loss",
+            "score": 212,
+            "num_comments": 26,
+            "permalink": "/r/technology/comments/sample_40/",
+            "created_utc": 1787063043,
+            "author": "user_technology_40",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_40/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-41",
+            "title": "Automated bug hunting tool discovers over 500 security flaws in open-source projects",
+            "score": 6485,
+            "num_comments": 1020,
+            "permalink": "/r/technology/comments/sample_41/",
+            "created_utc": 1787060722,
+            "author": "user_technology_41",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_41/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-42",
+            "title": "Next-gen OLED displays achieve 4000 nits peak brightness with zero risk of burn-in",
+            "score": 6208,
+            "num_comments": 934,
+            "permalink": "/r/technology/comments/sample_42/",
+            "created_utc": 1787059104,
+            "author": "user_technology_42",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_42/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-43",
+            "title": "Researchers develop neural network that operates directly on optical light signals",
+            "score": 4601,
+            "num_comments": 644,
+            "permalink": "/r/technology/comments/sample_43/",
+            "created_utc": 1787057474,
+            "author": "user_technology_43",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_43/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-44",
+            "title": "Tech industry adopts new universal standard for smart home device interoperability",
+            "score": 631,
+            "num_comments": 109,
+            "permalink": "/r/technology/comments/sample_44/",
+            "created_utc": 1787055426,
+            "author": "user_technology_44",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_44/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-45",
+            "title": "New open-source file format reduces storage footprint for large scientific datasets",
+            "score": 6630,
+            "num_comments": 419,
+            "permalink": "/r/technology/comments/sample_45/",
+            "created_utc": 1787053638,
+            "author": "user_technology_45",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_45/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-46",
+            "title": "Green computing initiative sets strict carbon intensity caps for cloud workloads",
+            "score": 2096,
+            "num_comments": 316,
+            "permalink": "/r/technology/comments/sample_46/",
+            "created_utc": 1787051665,
+            "author": "user_technology_46",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_46/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-47",
+            "title": "Micro-LED display technology enters mass production for smartwatch applications",
+            "score": 8037,
+            "num_comments": 444,
+            "permalink": "/r/technology/comments/sample_47/",
+            "created_utc": 1787050545,
+            "author": "user_technology_47",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_47/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-48",
+            "title": "Researchers develop ultra-sensitive biosensor for early disease detection",
+            "score": 6111,
+            "num_comments": 905,
+            "permalink": "/r/technology/comments/sample_48/",
+            "created_utc": 1787048453,
+            "author": "user_technology_48",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_48/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-49",
+            "title": "Open-source community builds fully functional open hardware laptop",
+            "score": 7270,
+            "num_comments": 1369,
+            "permalink": "/r/technology/comments/sample_49/",
+            "created_utc": 1787046317,
+            "author": "user_technology_49",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_49/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "technology-post-50",
+            "title": "New zero-knowledge proof scheme cuts verification time from seconds to milliseconds",
+            "score": 6508,
+            "num_comments": 436,
+            "permalink": "/r/technology/comments/sample_50/",
+            "created_utc": 1787044578,
+            "author": "user_technology_50",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/technology/comments/sample_50/"
+          }
+        }
+      ]
+    }
+  },
+  "gaming": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-1",
+            "title": "Indie masterpiece 'Echoes of Eternity' wins Game of the Year at international showcase",
+            "score": 4185,
+            "num_comments": 642,
+            "permalink": "/r/gaming/comments/sample_1/",
+            "created_utc": 1787132769,
+            "author": "user_gaming_1",
+            "link_flair_text": "Featured",
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_1/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-2",
+            "title": "Major game engine update adds real-time neural rendering and procedural world building",
+            "score": 6579,
+            "num_comments": 547,
+            "permalink": "/r/gaming/comments/sample_2/",
+            "created_utc": 1787131096,
+            "author": "user_gaming_2",
+            "link_flair_text": null,
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_2/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-3",
+            "title": "Developers release massive free expansion adding 40+ hours of story content",
+            "score": 3564,
+            "num_comments": 590,
+            "permalink": "/r/gaming/comments/sample_3/",
+            "created_utc": 1787129044,
+            "author": "user_gaming_3",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_3/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-4",
+            "title": "Classic 90s RPG gets full remade from the ground up with stunning stylized graphics",
+            "score": 4646,
+            "num_comments": 870,
+            "permalink": "/r/gaming/comments/sample_4/",
+            "created_utc": 1787128049,
+            "author": "user_gaming_4",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_4/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-5",
+            "title": "Esports tournament breaks viewership records with over 5 million concurrent viewers",
+            "score": 1565,
+            "num_comments": 242,
+            "permalink": "/r/gaming/comments/sample_5/",
+            "created_utc": 1787126138,
+            "author": "user_gaming_5",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_5/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-6",
+            "title": "Modding community creates complete overhaul mod replacing all game assets and mechanics",
+            "score": 5581,
+            "num_comments": 1115,
+            "permalink": "/r/gaming/comments/sample_6/",
+            "created_utc": 1787124103,
+            "author": "user_gaming_6",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_6/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-7",
+            "title": "New open-world survival game sells 2 million copies in its first weekend",
+            "score": 1764,
+            "num_comments": 244,
+            "permalink": "/r/gaming/comments/sample_7/",
+            "created_utc": 1787122709,
+            "author": "user_gaming_7",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_7/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-8",
+            "title": "Game developers share fascinating post-mortem on designing seamless seamless loading screens",
+            "score": 3458,
+            "num_comments": 367,
+            "permalink": "/r/gaming/comments/sample_8/",
+            "created_utc": 1787120847,
+            "author": "user_gaming_8",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_8/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-9",
+            "title": "Retro gaming enthusiast restores rare 1980s arcade cabinet to mint working condition",
+            "score": 7911,
+            "num_comments": 832,
+            "permalink": "/r/gaming/comments/sample_9/",
+            "created_utc": 1787119045,
+            "author": "user_gaming_9",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_9/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-10",
+            "title": "Speedrunner beats legendary difficulty setting in under 15 minutes using new skip",
+            "score": 2571,
+            "num_comments": 434,
+            "permalink": "/r/gaming/comments/sample_10/",
+            "created_utc": 1787117072,
+            "author": "user_gaming_10",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_10/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-11",
+            "title": "Next-gen physics engine enables fully destructible environments in real-time",
+            "score": 5970,
+            "num_comments": 1087,
+            "permalink": "/r/gaming/comments/sample_11/",
+            "created_utc": 1787114950,
+            "author": "user_gaming_11",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_11/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-12",
+            "title": "Community raises $3 million for children's hospitals during annual gaming marathon",
+            "score": 1802,
+            "num_comments": 117,
+            "permalink": "/r/gaming/comments/sample_12/",
+            "created_utc": 1787113317,
+            "author": "user_gaming_12",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_12/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-13",
+            "title": "New tactical shooter introduces innovative voice-command teammate AI mechanics",
+            "score": 4716,
+            "num_comments": 491,
+            "permalink": "/r/gaming/comments/sample_13/",
+            "created_utc": 1787111709,
+            "author": "user_gaming_13",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_13/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-14",
+            "title": "Highly anticipated sci-fi RPG releases official 20-minute gameplay walkthrough",
+            "score": 1235,
+            "num_comments": 126,
+            "permalink": "/r/gaming/comments/sample_14/",
+            "created_utc": 1787109236,
+            "author": "user_gaming_14",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_14/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-15",
+            "title": "Fighting game tournament features historic comeback victory in grand finals match",
+            "score": 3724,
+            "num_comments": 371,
+            "permalink": "/r/gaming/comments/sample_15/",
+            "created_utc": 1787108084,
+            "author": "user_gaming_15",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_15/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-16",
+            "title": "New VR headset introduces lightweight form factor and eye-tracking foveated rendering",
+            "score": 4462,
+            "num_comments": 695,
+            "permalink": "/r/gaming/comments/sample_16/",
+            "created_utc": 1787106011,
+            "author": "user_gaming_16",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_16/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-17",
+            "title": "Co-op puzzle game brings friends together with creative physics-based challenges",
+            "score": 1662,
+            "num_comments": 129,
+            "permalink": "/r/gaming/comments/sample_17/",
+            "created_utc": 1787104422,
+            "author": "user_gaming_17",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_17/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-18",
+            "title": "Symphonic orchestra performs live concert featuring iconic video game soundtracks",
+            "score": 6730,
+            "num_comments": 615,
+            "permalink": "/r/gaming/comments/sample_18/",
+            "created_utc": 1787102151,
+            "author": "user_gaming_18",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_18/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-19",
+            "title": "Deck-building roguelike releases new expansion with hundreds of unique card synergies",
+            "score": 3184,
+            "num_comments": 170,
+            "permalink": "/r/gaming/comments/sample_19/",
+            "created_utc": 1787100352,
+            "author": "user_gaming_19",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_19/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-20",
+            "title": "Game preservation foundation successfully archives over 10,000 retro titles",
+            "score": 1671,
+            "num_comments": 192,
+            "permalink": "/r/gaming/comments/sample_20/",
+            "created_utc": 1787099052,
+            "author": "user_gaming_20",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_20/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-21",
+            "title": "New cozy farming sim introduces multiplayer village building and seasonal festivals",
+            "score": 4567,
+            "num_comments": 706,
+            "permalink": "/r/gaming/comments/sample_21/",
+            "created_utc": 1787097043,
+            "author": "user_gaming_21",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_21/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-22",
+            "title": "Developers announce cross-platform progression and cross-play across all platforms",
+            "score": 2778,
+            "num_comments": 459,
+            "permalink": "/r/gaming/comments/sample_22/",
+            "created_utc": 1787095082,
+            "author": "user_gaming_22",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_22/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-23",
+            "title": "Stealth action game challenges players with hyper-reactive enemy artificial intelligence",
+            "score": 3454,
+            "num_comments": 190,
+            "permalink": "/r/gaming/comments/sample_23/",
+            "created_utc": 1787093586,
+            "author": "user_gaming_23",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_23/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-24",
+            "title": "Rhythm game championship showcases unbelievable reflexes and perfectionist play",
+            "score": 4648,
+            "num_comments": 711,
+            "permalink": "/r/gaming/comments/sample_24/",
+            "created_utc": 1787091863,
+            "author": "user_gaming_24",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_24/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-25",
+            "title": "Open-source game engine reaches major milestone with full Vulkan 1.3 renderer",
+            "score": 3406,
+            "num_comments": 519,
+            "permalink": "/r/gaming/comments/sample_25/",
+            "created_utc": 1787089551,
+            "author": "user_gaming_25",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_25/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-26",
+            "title": "Metroidvania adventure captivates players with gorgeous hand-drawn animation style",
+            "score": 5503,
+            "num_comments": 288,
+            "permalink": "/r/gaming/comments/sample_26/",
+            "created_utc": 1787088095,
+            "author": "user_gaming_26",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_26/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-27",
+            "title": "Real-time strategy game revitalizes genre with innovative terrain deformation mechanics",
+            "score": 1665,
+            "num_comments": 256,
+            "permalink": "/r/gaming/comments/sample_27/",
+            "created_utc": 1787086766,
+            "author": "user_gaming_27",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_27/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-28",
+            "title": "Community-created custom game mode becomes official permanent playlist mode",
+            "score": 4229,
+            "num_comments": 397,
+            "permalink": "/r/gaming/comments/sample_28/",
+            "created_utc": 1787084900,
+            "author": "user_gaming_28",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_28/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-29",
+            "title": "Graphics driver update boosts frame rates by up to 25% in popular ray-traced games",
+            "score": 1970,
+            "num_comments": 137,
+            "permalink": "/r/gaming/comments/sample_29/",
+            "created_utc": 1787082776,
+            "author": "user_gaming_29",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_29/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-30",
+            "title": "Narrative adventure game garners praise for emotional storytelling and meaningful choices",
+            "score": 7096,
+            "num_comments": 603,
+            "permalink": "/r/gaming/comments/sample_30/",
+            "created_utc": 1787081360,
+            "author": "user_gaming_30",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_30/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-31",
+            "title": "Space flight simulator releases ultra-realistic galaxy expansion with 1,000 systems",
+            "score": 227,
+            "num_comments": 31,
+            "permalink": "/r/gaming/comments/sample_31/",
+            "created_utc": 1787079014,
+            "author": "user_gaming_31",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_31/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-32",
+            "title": "Horror game utilizes binaural audio to create chilling psychological atmosphere",
+            "score": 4938,
+            "num_comments": 943,
+            "permalink": "/r/gaming/comments/sample_32/",
+            "created_utc": 1787077224,
+            "author": "user_gaming_32",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_32/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-33",
+            "title": "Base-building automation game allows players to construct factory mega-structures",
+            "score": 2657,
+            "num_comments": 359,
+            "permalink": "/r/gaming/comments/sample_33/",
+            "created_utc": 1787075721,
+            "author": "user_gaming_33",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_33/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-34",
+            "title": "Retro console FPGA clone supports 100% cycle-accurate playback of classic cartridges",
+            "score": 5018,
+            "num_comments": 668,
+            "permalink": "/r/gaming/comments/sample_34/",
+            "created_utc": 1787074102,
+            "author": "user_gaming_34",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_34/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-35",
+            "title": "MMORPG announces new expansion introducing submarine exploration and ocean raids",
+            "score": 7033,
+            "num_comments": 1149,
+            "permalink": "/r/gaming/comments/sample_35/",
+            "created_utc": 1787071561,
+            "author": "user_gaming_35",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_35/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-36",
+            "title": "Competitive moba balance patch addresses long-standing community meta concerns",
+            "score": 2153,
+            "num_comments": 212,
+            "permalink": "/r/gaming/comments/sample_36/",
+            "created_utc": 1787069752,
+            "author": "user_gaming_36",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_36/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-37",
+            "title": "Handheld gaming PC receives major system software update improving battery life by 30%",
+            "score": 2697,
+            "num_comments": 451,
+            "permalink": "/r/gaming/comments/sample_37/",
+            "created_utc": 1787067833,
+            "author": "user_gaming_37",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_37/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-38",
+            "title": "Challenging soulslike title praised for tight combat mechanics and majestic boss design",
+            "score": 3099,
+            "num_comments": 330,
+            "permalink": "/r/gaming/comments/sample_38/",
+            "created_utc": 1787066265,
+            "author": "user_gaming_38",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_38/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-39",
+            "title": "City builder simulation game introduces complex dynamic traffic and zoning systems",
+            "score": 5430,
+            "num_comments": 639,
+            "permalink": "/r/gaming/comments/sample_39/",
+            "created_utc": 1787064572,
+            "author": "user_gaming_39",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_39/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-40",
+            "title": "Tactical turn-based strategy game releases level editor and Steam Workshop integration",
+            "score": 3341,
+            "num_comments": 327,
+            "permalink": "/r/gaming/comments/sample_40/",
+            "created_utc": 1787063233,
+            "author": "user_gaming_40",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_40/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-41",
+            "title": "Game soundtrack composer releases vinyl soundtrack box set with acoustic arrangements",
+            "score": 6762,
+            "num_comments": 988,
+            "permalink": "/r/gaming/comments/sample_41/",
+            "created_utc": 1787060636,
+            "author": "user_gaming_41",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_41/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-42",
+            "title": "Cyberpunk action game receives major 2.0 update completely revamping skill trees",
+            "score": 7351,
+            "num_comments": 1107,
+            "permalink": "/r/gaming/comments/sample_42/",
+            "created_utc": 1787059105,
+            "author": "user_gaming_42",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_42/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-43",
+            "title": "New party game brings chaotic hilarious fun for local couch co-op gaming nights",
+            "score": 8020,
+            "num_comments": 1139,
+            "permalink": "/r/gaming/comments/sample_43/",
+            "created_utc": 1787057077,
+            "author": "user_gaming_43",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_43/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-44",
+            "title": "Pinball enthusiast constructs custom digital pinball machine with haptic feedback",
+            "score": 4019,
+            "num_comments": 589,
+            "permalink": "/r/gaming/comments/sample_44/",
+            "created_utc": 1787055987,
+            "author": "user_gaming_44",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_44/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-45",
+            "title": "Roguelite action platformer hits 5 million sales across console and PC platforms",
+            "score": 6939,
+            "num_comments": 371,
+            "permalink": "/r/gaming/comments/sample_45/",
+            "created_utc": 1787054235,
+            "author": "user_gaming_45",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_45/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-46",
+            "title": "Community modders add ray tracing and 4K textures to decade-old open-world game",
+            "score": 493,
+            "num_comments": 92,
+            "permalink": "/r/gaming/comments/sample_46/",
+            "created_utc": 1787051991,
+            "author": "user_gaming_46",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_46/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-47",
+            "title": "New arcade racing game delivers adrenaline-fueled arcade drift mechanics",
+            "score": 2425,
+            "num_comments": 312,
+            "permalink": "/r/gaming/comments/sample_47/",
+            "created_utc": 1787050455,
+            "author": "user_gaming_47",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_47/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-48",
+            "title": "Survival horror classic gets remastered audio and modern controller scheme",
+            "score": 512,
+            "num_comments": 71,
+            "permalink": "/r/gaming/comments/sample_48/",
+            "created_utc": 1787048238,
+            "author": "user_gaming_48",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_48/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-49",
+            "title": "Indie studio reveals beautiful handcrafted paper-mache puzzle game trailer",
+            "score": 6845,
+            "num_comments": 1349,
+            "permalink": "/r/gaming/comments/sample_49/",
+            "created_utc": 1787046860,
+            "author": "user_gaming_49",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_49/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "gaming-post-50",
+            "title": "Global game jam produces over 8,000 innovative prototype games in 48 hours",
+            "score": 788,
+            "num_comments": 141,
+            "permalink": "/r/gaming/comments/sample_50/",
+            "created_utc": 1787044732,
+            "author": "user_gaming_50",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/gaming/comments/sample_50/"
+          }
+        }
+      ]
+    }
+  },
+  "aww": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-1",
+            "title": "Rescued Golden Retriever puppy experiences snow for the very first time",
+            "score": 8123,
+            "num_comments": 651,
+            "permalink": "/r/aww/comments/sample_1/",
+            "created_utc": 1787132639,
+            "author": "user_aww_1",
+            "link_flair_text": "Featured",
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_1/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-2",
+            "title": "Cozy kitten falls asleep inside owner's warm sweater pocket",
+            "score": 4069,
+            "num_comments": 791,
+            "permalink": "/r/aww/comments/sample_2/",
+            "created_utc": 1787131541,
+            "author": "user_aww_2",
+            "link_flair_text": null,
+            "stickied": true,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_2/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-3",
+            "title": "Baby otter holding hands with its mother while taking an afternoon nap",
+            "score": 3898,
+            "num_comments": 204,
+            "permalink": "/r/aww/comments/sample_3/",
+            "created_utc": 1787129048,
+            "author": "user_aww_3",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_3/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-4",
+            "title": "Shelter dog gets adopted after 400 days and can't stop wagging his tail",
+            "score": 4005,
+            "num_comments": 417,
+            "permalink": "/r/aww/comments/sample_4/",
+            "created_utc": 1787127500,
+            "author": "user_aww_4",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_4/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-5",
+            "title": "Tiny duckling follows a friendly cat around the garden all afternoon",
+            "score": 292,
+            "num_comments": 17,
+            "permalink": "/r/aww/comments/sample_5/",
+            "created_utc": 1787126009,
+            "author": "user_aww_5",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_5/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-6",
+            "title": "Fluffy Samoyed dog smiling happily during her morning walk in the park",
+            "score": 1310,
+            "num_comments": 74,
+            "permalink": "/r/aww/comments/sample_6/",
+            "created_utc": 1787124314,
+            "author": "user_aww_6",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_6/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-7",
+            "title": "Playful hamster discovers how to run through a mini obstacle course",
+            "score": 6031,
+            "num_comments": 1061,
+            "permalink": "/r/aww/comments/sample_7/",
+            "created_utc": 1787122012,
+            "author": "user_aww_7",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_7/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-8",
+            "title": "Rescued baby kangaroo cuddling with a plush teddy bear at wildlife sanctuary",
+            "score": 6521,
+            "num_comments": 669,
+            "permalink": "/r/aww/comments/sample_8/",
+            "created_utc": 1787120798,
+            "author": "user_aww_8",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_8/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-9",
+            "title": "Mama cat gently grooming her newborn kittens on a sunny windowsill",
+            "score": 7774,
+            "num_comments": 918,
+            "permalink": "/r/aww/comments/sample_9/",
+            "created_utc": 1787119159,
+            "author": "user_aww_9",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_9/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-10",
+            "title": "Senior dog gets a custom wheelchair and runs joyfully through the grass",
+            "score": 1461,
+            "num_comments": 284,
+            "permalink": "/r/aww/comments/sample_10/",
+            "created_utc": 1787116449,
+            "author": "user_aww_10",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_10/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-11",
+            "title": "Baby sloth giving a tiny slow-motion wave to the wildlife shelter vet",
+            "score": 978,
+            "num_comments": 146,
+            "permalink": "/r/aww/comments/sample_11/",
+            "created_utc": 1787114714,
+            "author": "user_aww_11",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_11/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-12",
+            "title": "Adorable seal pup resting peacefully on a pebble beach",
+            "score": 747,
+            "num_comments": 54,
+            "permalink": "/r/aww/comments/sample_12/",
+            "created_utc": 1787113622,
+            "author": "user_aww_12",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_12/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-13",
+            "title": "Two panda cubs playing tag on a wooden climbing structure",
+            "score": 6888,
+            "num_comments": 971,
+            "permalink": "/r/aww/comments/sample_13/",
+            "created_utc": 1787111629,
+            "author": "user_aww_13",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_13/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-14",
+            "title": "Little Corgi puppy attempting his first big stair climb with determination",
+            "score": 1341,
+            "num_comments": 240,
+            "permalink": "/r/aww/comments/sample_14/",
+            "created_utc": 1787109235,
+            "author": "user_aww_14",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_14/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-15",
+            "title": "Rescued fox cub making happy chirping sounds while getting belly rubs",
+            "score": 4293,
+            "num_comments": 574,
+            "permalink": "/r/aww/comments/sample_15/",
+            "created_utc": 1787108130,
+            "author": "user_aww_15",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_15/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-16",
+            "title": "Fluffy alpaca wearing a handmade woolen scarf at a mountain farm",
+            "score": 2454,
+            "num_comments": 123,
+            "permalink": "/r/aww/comments/sample_16/",
+            "created_utc": 1787106363,
+            "author": "user_aww_16",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_16/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-17",
+            "title": "Baby hedgehog curling into a tiny ball before falling asleep in a warm towel",
+            "score": 598,
+            "num_comments": 37,
+            "permalink": "/r/aww/comments/sample_17/",
+            "created_utc": 1787104247,
+            "author": "user_aww_17",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_17/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-18",
+            "title": "Friendly capybara lounging calmly while small birds perch on its back",
+            "score": 3880,
+            "num_comments": 240,
+            "permalink": "/r/aww/comments/sample_18/",
+            "created_utc": 1787102781,
+            "author": "user_aww_18",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_18/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-19",
+            "title": "Kitten discovers mirror reflection and does a tiny sideways crab walk",
+            "score": 3484,
+            "num_comments": 416,
+            "permalink": "/r/aww/comments/sample_19/",
+            "created_utc": 1787100648,
+            "author": "user_aww_19",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_19/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-20",
+            "title": "Dog greets returning owner at the door with his favorite squeaky toy",
+            "score": 2932,
+            "num_comments": 203,
+            "permalink": "/r/aww/comments/sample_20/",
+            "created_utc": 1787098730,
+            "author": "user_aww_20",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_20/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-21",
+            "title": "Three tiny foster kittens sleeping together in a cozy heart-shaped pile",
+            "score": 922,
+            "num_comments": 58,
+            "permalink": "/r/aww/comments/sample_21/",
+            "created_utc": 1787096892,
+            "author": "user_aww_21",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_21/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-22",
+            "title": "Baby goat practicing its first bouncy hops across the farm yard",
+            "score": 5874,
+            "num_comments": 1039,
+            "permalink": "/r/aww/comments/sample_22/",
+            "created_utc": 1787094865,
+            "author": "user_aww_22",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_22/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-23",
+            "title": "Golden Retriever adopting a orphaned kitten and protecting it everywhere",
+            "score": 997,
+            "num_comments": 141,
+            "permalink": "/r/aww/comments/sample_23/",
+            "created_utc": 1787093138,
+            "author": "user_aww_23",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_23/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-24",
+            "title": "Sleepy red panda napping comfortably on a high tree branch",
+            "score": 7305,
+            "num_comments": 481,
+            "permalink": "/r/aww/comments/sample_24/",
+            "created_utc": 1787091540,
+            "author": "user_aww_24",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_24/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-25",
+            "title": "Rescued owl giving a soft hoot and leaning in for gentle feather scratches",
+            "score": 2968,
+            "num_comments": 292,
+            "permalink": "/r/aww/comments/sample_25/",
+            "created_utc": 1787089783,
+            "author": "user_aww_25",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_25/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-26",
+            "title": "Miniature piglet wearing tiny booties trying to walk on hardwood floors",
+            "score": 2400,
+            "num_comments": 174,
+            "permalink": "/r/aww/comments/sample_26/",
+            "created_utc": 1787088612,
+            "author": "user_aww_26",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_26/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-27",
+            "title": "Cat gently tapping owner's shoulder to request morning forehead kisses",
+            "score": 4902,
+            "num_comments": 370,
+            "permalink": "/r/aww/comments/sample_27/",
+            "created_utc": 1787086087,
+            "author": "user_aww_27",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_27/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-28",
+            "title": "Bunny rabbit doing a happy 'binky' twist jump across the living room rug",
+            "score": 4417,
+            "num_comments": 813,
+            "permalink": "/r/aww/comments/sample_28/",
+            "created_utc": 1787084944,
+            "author": "user_aww_28",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_28/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-29",
+            "title": "Baby elephant trying to learn how to use its trunk to splash water",
+            "score": 4802,
+            "num_comments": 460,
+            "permalink": "/r/aww/comments/sample_29/",
+            "created_utc": 1787082619,
+            "author": "user_aww_29",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_29/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-30",
+            "title": "Old farm cat welcoming new baby chicks into the barn with sweet purrs",
+            "score": 2109,
+            "num_comments": 111,
+            "permalink": "/r/aww/comments/sample_30/",
+            "created_utc": 1787080590,
+            "author": "user_aww_30",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_30/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-31",
+            "title": "Shiba Inu dog doing his iconic happy ear-wiggle dance before dinner",
+            "score": 6488,
+            "num_comments": 1201,
+            "permalink": "/r/aww/comments/sample_31/",
+            "created_utc": 1787079087,
+            "author": "user_aww_31",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_31/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-32",
+            "title": "Rescued squirrel storing hazelnut treats inside a cozy hand-knitted beanie",
+            "score": 5047,
+            "num_comments": 641,
+            "permalink": "/r/aww/comments/sample_32/",
+            "created_utc": 1787077159,
+            "author": "user_aww_32",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_32/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-33",
+            "title": "Playful ferret doing a silly happy dance through a tunnel tube",
+            "score": 6792,
+            "num_comments": 476,
+            "permalink": "/r/aww/comments/sample_33/",
+            "created_utc": 1787075620,
+            "author": "user_aww_33",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_33/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-34",
+            "title": "Baby sea otter floating lazily on its back eating a little clam",
+            "score": 5774,
+            "num_comments": 881,
+            "permalink": "/r/aww/comments/sample_34/",
+            "created_utc": 1787073811,
+            "author": "user_aww_34",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_34/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-35",
+            "title": "Kitten trying to catch sunbeams dancing on the living room rug",
+            "score": 8037,
+            "num_comments": 1182,
+            "permalink": "/r/aww/comments/sample_35/",
+            "created_utc": 1787072371,
+            "author": "user_aww_35",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_35/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-36",
+            "title": "Dog waiting patiently every day at the bus stop for his favorite human kid",
+            "score": 4079,
+            "num_comments": 724,
+            "permalink": "/r/aww/comments/sample_36/",
+            "created_utc": 1787070301,
+            "author": "user_aww_36",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_36/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-37",
+            "title": "Pair of lovebirds gently grooming each other's colorful feathers",
+            "score": 7516,
+            "num_comments": 1105,
+            "permalink": "/r/aww/comments/sample_37/",
+            "created_utc": 1787068298,
+            "author": "user_aww_37",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_37/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-38",
+            "title": "Tiny rescue Pomeranian dog smiling brightly after her bath time",
+            "score": 3811,
+            "num_comments": 526,
+            "permalink": "/r/aww/comments/sample_38/",
+            "created_utc": 1787066904,
+            "author": "user_aww_38",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_38/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-39",
+            "title": "Mama duck proudly leading her twelve tiny ducklings across the pond",
+            "score": 5508,
+            "num_comments": 336,
+            "permalink": "/r/aww/comments/sample_39/",
+            "created_utc": 1787065195,
+            "author": "user_aww_39",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_39/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-40",
+            "title": "Cat curling up tightly like a donut inside a small cardboard box",
+            "score": 7877,
+            "num_comments": 1305,
+            "permalink": "/r/aww/comments/sample_40/",
+            "created_utc": 1787063161,
+            "author": "user_aww_40",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_40/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-41",
+            "title": "Playful calf running joyful laps around the pasture in spring",
+            "score": 7890,
+            "num_comments": 735,
+            "permalink": "/r/aww/comments/sample_41/",
+            "created_utc": 1787061345,
+            "author": "user_aww_41",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_41/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-42",
+            "title": "Baby hedgehog getting a gentle warm bath in a tea cup",
+            "score": 6831,
+            "num_comments": 616,
+            "permalink": "/r/aww/comments/sample_42/",
+            "created_utc": 1787059738,
+            "author": "user_aww_42",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_42/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-43",
+            "title": "Dog bringing his favorite blanket to share with the family cat",
+            "score": 7857,
+            "num_comments": 920,
+            "permalink": "/r/aww/comments/sample_43/",
+            "created_utc": 1787057794,
+            "author": "user_aww_43",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_43/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-44",
+            "title": "Rescued koala joey holding tightly onto a plush eucalyptus branch",
+            "score": 1816,
+            "num_comments": 141,
+            "permalink": "/r/aww/comments/sample_44/",
+            "created_utc": 1787055395,
+            "author": "user_aww_44",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_44/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-45",
+            "title": "Two golden retriever brothers hugging each other during an afternoon nap",
+            "score": 2744,
+            "num_comments": 355,
+            "permalink": "/r/aww/comments/sample_45/",
+            "created_utc": 1787054084,
+            "author": "user_aww_45",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_45/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-46",
+            "title": "Tiny kitten learning how to purr loudly for the very first time",
+            "score": 1941,
+            "num_comments": 288,
+            "permalink": "/r/aww/comments/sample_46/",
+            "created_utc": 1787052203,
+            "author": "user_aww_46",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_46/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-47",
+            "title": "Senior cat getting cozy under a warm fleece blanket on rainy afternoon",
+            "score": 6872,
+            "num_comments": 388,
+            "permalink": "/r/aww/comments/sample_47/",
+            "created_utc": 1787050829,
+            "author": "user_aww_47",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_47/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-48",
+            "title": "Baby penguin taking its first wobbly steps on the icy sanctuary floor",
+            "score": 2451,
+            "num_comments": 169,
+            "permalink": "/r/aww/comments/sample_48/",
+            "created_utc": 1787048978,
+            "author": "user_aww_48",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_48/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-49",
+            "title": "Dog wagging his tail in his sleep while dreaming of running in fields",
+            "score": 8072,
+            "num_comments": 691,
+            "permalink": "/r/aww/comments/sample_49/",
+            "created_utc": 1787046649,
+            "author": "user_aww_49",
+            "link_flair_text": "Featured",
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_49/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "id": "aww-post-50",
+            "title": "Rescue puppy falling asleep in the car ride on the way to her forever home",
+            "score": 349,
+            "num_comments": 48,
+            "permalink": "/r/aww/comments/sample_50/",
+            "created_utc": 1787045297,
+            "author": "user_aww_50",
+            "link_flair_text": null,
+            "stickied": false,
+            "thumbnail": null,
+            "url": "https://reddit.com/r/aww/comments/sample_50/"
+          }
+        }
+      ]
+    }
+  }
+}
