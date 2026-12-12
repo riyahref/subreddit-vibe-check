@@ -80,7 +80,6 @@ export async function fetchSubredditHotPosts(subreddit) {
   try {
     const directRes = await fetch(directUrl, {
       headers: {
-        "User-Agent": "web:subreddit-vibe-check:v1.0.0 (by /u/vibecheck_bot2)",
         Accept: "application/json",
       },
     });

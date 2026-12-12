@@ -1,9 +1,40 @@
 /**
- * Vercel Serverless Function to proxy public Reddit hot posts.
- * Server-side proxying avoids browser CORS restrictions and bypasses cloud IP blocks.
+ * Vercel Serverless Function: fetch a subreddit's hot posts through Reddit's
+ * official OAuth API (application-only "client_credentials" grant).
+ *
+ * Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET (create a "script" or "web"
+ * app at https://www.reddit.com/prefs/apps). Without them this endpoint
+ * returns 503 and the client falls back to the bundled sample dataset.
  */
 
-// Server-side proxy fallback exists because Reddit blocks direct unauthenticated requests from cloud/datacenter IPs as of their 2026 anti-bot policy.
+const USER_AGENT = "web:subreddit-vibe-check:v1.0.0 (by /u/vibecheck_bot2)";
+let cachedToken = null; // { value, expiresAt }
+
+async function getAppToken(clientId, clientSecret) {
+  if (cachedToken && cachedToken.expiresAt > Date.now() + 60_000) {
+    return cachedToken.value;
+  }
+  const basic = Buffer.from(`${clientId}:${clientSecret}`).toString("base64");
+  const res = await fetch("https://www.reddit.com/api/v1/access_token", {
+    method: "POST",
+    headers: {
+      Authorization: `Basic ${basic}`,
+      "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": USER_AGENT,
+    },
+    body: "grant_type=client_credentials",
+  });
+  if (!res.ok) {
+    throw new Error(`Reddit token request failed (${res.status})`);
+  }
+  const json = await res.json();
+  cachedToken = {
+    value: json.access_token,
+    expiresAt: Date.now() + (json.expires_in || 3600) * 1000,
+  };
+  return cachedToken.value;
+}
+
 export default async function handler(req, res) {
   const subreddit = req.query?.subreddit;
 
@@ -28,67 +59,43 @@ export default async function handler(req, res) {
     });
   }
 
-  const targetUrl = `https://www.reddit.com/r/${encodeURIComponent(cleaned)}/hot.json?limit=50`;
-  const userAgent = "web:subreddit-vibe-check:v1.0.0 (by /u/vibecheck_bot2)";
+  const clientId = process.env.REDDIT_CLIENT_ID;
+  const clientSecret = process.env.REDDIT_CLIENT_SECRET;
+  if (!clientId || !clientSecret) {
+    return res.status(503).json({
+      error: 503,
+      message: "Live Reddit access is not configured on this deployment.",
+    });
+  }
 
-  const proxies = [
-    `https://api.allorigins.win/raw?url=${encodeURIComponent(targetUrl)}`,
-    `https://corsproxy.io/?url=${encodeURIComponent(targetUrl)}`,
-  ];
-
-  let redditData = null;
-
-  for (const proxyUrl of proxies) {
-    try {
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 8000);
-
-      const proxyRes = await fetch(proxyUrl, {
+  let redditData;
+  try {
+    const token = await getAppToken(clientId, clientSecret);
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 8000);
+    const redditRes = await fetch(
+      `https://oauth.reddit.com/r/${encodeURIComponent(cleaned)}/hot?limit=50&raw_json=1`,
+      {
         headers: {
-          "User-Agent": userAgent,
+          Authorization: `Bearer ${token}`,
+          "User-Agent": USER_AGENT,
           Accept: "application/json",
         },
         signal: controller.signal,
-      });
-      clearTimeout(timeoutId);
-
-      if (!proxyRes.ok) {
-        continue;
-      }
-
-      const text = await proxyRes.text();
-      let json;
-      try {
-        json = JSON.parse(text);
-      } catch (err) {
-        continue;
-      }
-
-      // Filter out CorsProxy paid-plan limit error response
-      if (
-        json?.error &&
-        typeof json.error === "string" &&
-        json.error.includes("Server-side requests are not allowed")
-      ) {
-        continue;
-      }
-
-      redditData = json;
-      break;
-    } catch (err) {
-      // Proxy failed or timed out, attempt next proxy fallback
-      continue;
-    }
-  }
-
-  if (!redditData) {
-    console.log(
-      `[api/reddit] All proxies failed to reach Reddit for r/${cleaned}`,
+      },
     );
+    clearTimeout(timeoutId);
+
+    if (redditRes.status === 404) redditData = { error: 404 };
+    else if (redditRes.status === 403) redditData = { error: 403 };
+    else if (redditRes.status === 429) redditData = { error: 429 };
+    else if (!redditRes.ok) redditData = { error: redditRes.status };
+    else redditData = await redditRes.json();
+  } catch (err) {
+    console.log(`[api/reddit] Reddit API request failed for r/${cleaned}: ${err.message}`);
     return res.status(502).json({
       error: 502,
-      message:
-        "Unable to reach Reddit right now. Please try again in a moment.",
+      message: "Unable to reach Reddit right now. Please try again in a moment.",
     });
   }
 
